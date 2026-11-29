@@ -2,7 +2,7 @@
 
 Personal portfolio website: a dark, space-themed single-page site built with plain HTML, CSS and JavaScript (no frameworks).
 
-Live site: https://codewpranjal.github.io
+Live site: https://pranjalportfolio02.netlify.app/
 
 ## Features
 - Interactive particle name in the hero, a self-typing Java class, and a full-page space background (stars, planets, code symbols)
